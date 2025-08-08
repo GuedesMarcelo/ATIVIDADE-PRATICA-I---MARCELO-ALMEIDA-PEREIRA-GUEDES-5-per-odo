@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mini Feed</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <nav>
+                <ul>
+                    <li class="icon home" title="Home"></li>
+                    <li class="icon search" title="Buscar"></li>
+                    <li class="icon add" title="Adicionar"></li>
+                    <li class="icon profile" title="Perfil"></li>
+                </ul>
+            </nav>
+        </aside>
+        <main class="feed">
+            <section class="profile-header">
+                <img src="../imagem/Marcelo.jpg" alt="Marcelo Gueddes" class="profile-pic" />
+                <div class="profile-info">
+                    <h2>Marcelo Guedes</h2>
+                    <p>@almeidaguedes0</p>
+                </div>
+                <button class="edit-profile-btn">Editar Perfil</button>
+            </section>
+            <section class="post-input">
+                <textarea placeholder="Quais são as novidades?"></textarea>
+                <button class="post-btn">Postar</button>
+            </section>
+            <section class="posts">
+                <article class="post">
+                    <div class="post-header">
+                        <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="João Silva" class="post-profile-pic" />
+                        <div class="post-user-info">
+                            <strong>João Silva</strong> <span>@joaosilva</span>
+                        </div>
+                    </div>
+                    <p class="post-content">Fala galeraaa 💻</p>
+                    <div class="post-footer">
+                        <span>❤️ 253 curtidas</span>
+                        <span>💬 3 comentários</span>
+                    </div>
+                </article>
+                <article class="post">
+                    <div class="post-header">
+                        <img src="https://randomuser.me/api/portraits/women/46.jpg" alt="Ana Paula" class="post-profile-pic" />
+                        <div class="post-user-info">
+                            <strong>Ana Paula</strong> <span>@anapaula</span>
+                        </div>
+                    </div>
+                    <p class="post-content">oiiiiiiiiiiiii</p>
+                    <div class="post-footer">
+                        <span>❤️ 9 curtidas</span>
+                        <span>💬 1 comentário</span>
+                    </div>
+                </article>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
